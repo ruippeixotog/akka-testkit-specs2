@@ -1,3 +1,7 @@
+### 0.5.0 (Dec 6, 2026)
+
+Updated Pekko modules to Pekko 2.0.0, which requires Java 17+ (#370).
+
 ### 0.4.1 (Jan 20, 2026)
 
 Improved reported error location in match failures (#311).
